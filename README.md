@@ -41,11 +41,16 @@ I've been writing software professionally since 2021. PHP, jQuery, and AngularJS
 
 I daily-drove EndeavourOS for a long time (Arch, btw). These days I work on a Mac. I'll still happily talk Linux if you give me an opening.
 
-<!--
-Home desktop photo or screenshot goes here when ready.
-Add your image at assets/home-desktop.png and move the line below outside this comment.
-![My desktop setup at home](assets/home-desktop.png)
--->
+**Home desktop**
+
+- **CPU** — AMD Ryzen 7 9800X3D
+- **GPU** — NVIDIA GeForce RTX 3080
+- **RAM** — 32 GB DDR5
+- **Storage** — 1 TB NVMe SSD + 480 GB SATA SSD
+
+## How I use AI
+
+I like giving coding agents a well-scoped task and letting them take it from a plan to a tested change while I work on something else. A clear brief and checks I can review make that work. I'll reach for a smaller model for routine work and save the heavier ones for problems that need more thought.
 
 ## Down the Rust rabbit hole
 
