@@ -1,38 +1,56 @@
-## 👋 Hey, I'm Thiago
+<!--
+PROFILE EDITING NOTES
+Each badge has its own line. Edit its label, six-digit hex color, or logo slug.
+Change style=for-the-badge to style=flat-square for a more compact look.
+Simple Icons logo slugs are listed at https://simpleicons.org/.
+-->
 
-I'm a mid-level full stack developer with a strong passion for frontend. I currently work with **TypeScript**, **React**, and **Node.js**, but lately I've been diving deep into **Rust** and really enjoying the challenge.
+<h1 align="center">Hey, I'm Thiago 👋</h1>
+<p align="center"><strong>Full-stack developer with a soft spot for the frontend</strong></p>
+<p align="center">São Paulo, Brazil</p>
 
-### 🧠 What drives me
+I like making interfaces feel fast and figuring out where the milliseconds went when they don't. Most days that means TypeScript, React, and Node.js. Sometimes it means getting sidetracked by how JavaScript works under the hood.
 
-I love building real solutions for real people. Seeing a project actually running and making a difference is what keeps me going. I'm always chasing that "aha" moment.
+## How I got here
 
-I'm the kind of person who enjoys digging into the details of JavaScript, understanding how things work under the hood. But learning Rust has been a whole new level. Sometimes I feel like I know nothing, and that's exactly what makes it fun. It forces me to grow.
+I've been writing software professionally since 2021. PHP, jQuery, and AngularJS were part of the early days. Angular, C#, and even Visual Basic made appearances along the way. These days I reach for TypeScript first. I used to ask jQuery to find a button. Now I ask TypeScript if it might be null.
 
-Right now, I'm focused on improving my fundamentals by studying:
-- Data structures and algorithms
-- Software architecture
-- Design patterns
-- System design
+## What's in the toolbox
 
-To really get it, I’ve been building things from scratch — my own shell, a simple database, and whatever else helps me understand how computers work at a deeper level.
+**Frontend**
 
-### 💼 Experience
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-343124?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-203744?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-27272A?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
-I've been working professionally since **2021**, and along the way I've had my fair share of adventures with **PHP**, **jQuery**, **AngularJS**, and even some less joyful moments with **Angular**, **C#**, and **Visual Basic**.
+**Backend and data**
 
-### 🛠️ Tools I use often
-- TypeScript / JavaScript
-- React / Next.js
-- Node.js / Express
-- Rust (currently learning)
-- PostgreSQL, Redis, MongoDB
-- Docker, Linux, Git
+![Node.js](https://img.shields.io/badge/Node.js-315C2B?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-333333?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-A4212B?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-216843?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### 🧪 Currently exploring
-- Systems programming with Rust
-- LeetCode and CS fundamentals
-- Writing cleaner, more maintainable, and more performant code
+**Tools**
 
----
+![Docker](https://img.shields.io/badge/Docker-166A9A?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-A83C2A?style=for-the-badge&logo=git&logoColor=white)
 
-> 💬 Always down to connect, share ideas, or build cool stuff together.
+## My setup
+
+I daily-drove EndeavourOS for a long time (Arch, btw). These days I work on a Mac. I'll still happily talk Linux if you give me an opening.
+
+<!--
+Home desktop photo or screenshot goes here when ready.
+Add your image at assets/home-desktop.png and move the line below outside this comment.
+![My desktop setup at home](assets/home-desktop.png)
+-->
+
+## Down the Rust rabbit hole
+
+![Rust](https://img.shields.io/badge/Rust-8C3B26?style=for-the-badge&logo=rust&logoColor=white)
+
+My favorite way to learn how something works is to try building a tiny version of it. That's how I ended up tinkering with a shell and a toy database. Rust has been a fun excuse to think more carefully about what the machine is doing.
+
+I'm also into games. Always happy to talk frontend, Rust, or what you've been playing lately.
